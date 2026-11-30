@@ -2,7 +2,6 @@ import Image from "next/image";
 import Link from "next/link";
 import lunaNote from "@/data/luna-note.json";
 import diary from "@/data/diary.json";
-import flower from "@/data/flower.json";
 import season from "@/data/season.json";
 import { DEV_LOG_ENTRIES } from "@/data/dev-log";
 
@@ -161,6 +160,13 @@ export default function Home() {
             毎日の挨拶と、ルナの日々はこちら。@luna_stella.jp
           </p>
         </a>
+        <Link href="/daily" className={card}>
+          <p className="text-xl">📔</p>
+          <h3 className="mt-1.5 text-sm font-bold">ルナの日常</h3>
+          <p className={`mt-1 text-xs sm:text-sm ${sub}`}>
+            Instagramの日常投稿を、ここでも読めるよ。アカウントがなくても大丈夫。
+          </p>
+        </Link>
         <div className={`${card} bg-white/50`}>
           <p className="text-xl">🧪</p>
           <h3 className="mt-1.5 text-sm font-bold">
@@ -183,24 +189,6 @@ export default function Home() {
             最新：{latestLog.date}「{latestLog.title}」
           </p>
         </Link>
-        {flower.linkUrl ? (
-          <a href={flower.linkUrl} target="_blank" rel="noreferrer" className={card}>
-            <p className="text-xl">🌱</p>
-            <h3 className="mt-1.5 text-sm font-bold">
-              今のお花
-              <span className="ml-2 rounded-full bg-emerald-200 px-2 py-0.5 text-[11px] font-semibold text-emerald-900/80">
-                新しい様子
-              </span>
-            </h3>
-            <p className={`mt-1 text-xs sm:text-sm ${sub}`}>{flower.note}</p>
-          </a>
-        ) : (
-          <div className={card}>
-            <p className="text-xl">🌱</p>
-            <h3 className="mt-1.5 text-sm font-bold">今のお花</h3>
-            <p className={`mt-1 text-xs sm:text-sm ${sub}`}>{flower.note}</p>
-          </div>
-        )}
       </section>
 
       {/* みんなの日記（細い帯） */}
