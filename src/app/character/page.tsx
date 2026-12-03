@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import MeetMembers from "./MeetMembers";
 import { AGENT_MEMBERS } from "@/data/agents";
 
@@ -24,6 +25,16 @@ export default async function CharacterPage({
         お家のメンバーたちです。顔をタップすると、その子の部屋に入れます。
         声をかけると、返事が返ってきて、星が積もっていきます。
       </p>
+      <div className="mt-6">
+        <Image
+          src="/members-hinadan.webp"
+          alt="LUNA's Constellations のメンバー全員（ルナ、シリウス、スピカ、ステラ、セレーネ、ナノ、ひな、こはく）の集合写真。ひな壇に2段で並んでいる"
+          width={1376}
+          height={768}
+          priority
+          className="w-full rounded-3xl shadow-md shadow-purple-100 ring-2 ring-white/70"
+        />
+      </div>
       <div className="mt-8">
         <MeetMembers initialId={initialId} />
       </div>
