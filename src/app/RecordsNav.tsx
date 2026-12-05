@@ -1,14 +1,14 @@
 import Link from "next/link";
 
-// dev-log と月報「今月の家」は、どちらから入っても両方読めるようにする案内。
-// dev-log = 取り組みが一区切りついたときの記録、月報 = その月の実験のまとめ。
+// ルナのできたこと と月報「今月の家」は、どちらから入っても両方読めるようにする案内。
+// ルナのできたこと = 取り組みが一区切りついたときの記録、月報 = その月の実験のまとめ。
 export default function RecordsNav({ current }: { current: "dev-log" | "monthly" }) {
   const items = [
     {
       key: "dev-log" as const,
       href: "/dev-log",
-      title: "dev-log",
-      note: "取り組みの節目の記録",
+      title: "ルナのできたこと",
+      note: "一区切りついた取り組みのまとめ",
     },
     {
       key: "monthly" as const,

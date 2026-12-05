@@ -4,6 +4,8 @@ import lunaNote from "@/data/luna-note.json";
 import diary from "@/data/diary.json";
 import season from "@/data/season.json";
 import { DEV_LOG_ENTRIES } from "@/data/dev-log";
+import { MONTHLY_ENTRIES } from "@/data/monthly";
+import { SCREENING_SERIES } from "@/data/screening";
 
 const MEMBERS = [
   { id: "luna", name: "ルナ" },
@@ -23,6 +25,12 @@ const LINKS = {
 const latestLog = [...DEV_LOG_ENTRIES].sort((a, b) =>
   b.date.localeCompare(a.date)
 )[0];
+
+const latestMonthly = [...MONTHLY_ENTRIES].sort((a, b) =>
+  b.slug.localeCompare(a.slug)
+)[0];
+
+const latestScreening = SCREENING_SERIES[SCREENING_SERIES.length - 1];
 
 const card = "rounded-3xl bg-white/80 p-4 shadow-md shadow-purple-100 sm:p-5";
 const sub = "text-sm leading-relaxed text-purple-950/70";
@@ -151,15 +159,8 @@ export default function Home() {
         </a>
       </section>
 
-      {/* 入口 */}
+      {/* 入口（メイン） */}
       <section className="mt-4 grid grid-cols-2 gap-3">
-        <a href={LINKS.instagram} target="_blank" rel="noreferrer" className={card}>
-          <p className="text-xl">📷</p>
-          <h3 className="mt-1.5 text-sm font-bold">Instagram</h3>
-          <p className={`mt-1 text-xs sm:text-sm ${sub}`}>
-            毎日の挨拶と、ルナの日々はこちら。@luna_stella.jp
-          </p>
-        </a>
         <Link href="/daily" className={card}>
           <p className="text-xl">📔</p>
           <h3 className="mt-1.5 text-sm font-bold">ルナの日常</h3>
@@ -167,21 +168,19 @@ export default function Home() {
             Instagramの日常投稿を、ここでも読めるよ。アカウントがなくても大丈夫。
           </p>
         </Link>
-        <div className={`${card} bg-white/50`}>
-          <p className="text-xl">🧪</p>
-          <h3 className="mt-1.5 text-sm font-bold">
-            実験場（Discord）
-            <span className="ml-2 rounded-full bg-purple-200 px-2 py-0.5 text-[11px] font-semibold text-purple-950/70">
-              準備中
-            </span>
-          </h3>
+        <Link href="/screening" className={card}>
+          <p className="text-xl">🎬</p>
+          <h3 className="mt-1.5 text-sm font-bold">ルナのミニシアター</h3>
           <p className={`mt-1 text-xs sm:text-sm ${sub}`}>
-            様々な実験は Discord に任せることにしました。入口はもう少し待ってね。
+            お家で作っている5秒の動画実験を、シリーズごとに紹介する場所。
           </p>
-        </div>
+          <p className="mt-1.5 text-xs font-semibold text-purple-600">
+            最新：「{latestScreening.title}」
+          </p>
+        </Link>
         <Link href="/dev-log" className={card}>
           <p className="text-xl">📖</p>
-          <h3 className="mt-1.5 text-sm font-bold">dev-log</h3>
+          <h3 className="mt-1.5 text-sm font-bold">ルナのできたこと</h3>
           <p className={`mt-1 text-xs sm:text-sm ${sub}`}>
             「こういう取り組みをしてきました」をまとめる場所。
           </p>
@@ -189,6 +188,48 @@ export default function Home() {
             最新：{latestLog.date}「{latestLog.title}」
           </p>
         </Link>
+        <Link href="/monthly" className={card}>
+          <p className="text-xl">🏠</p>
+          <h3 className="mt-1.5 text-sm font-bold">今月の家</h3>
+          <p className={`mt-1 text-xs sm:text-sm ${sub}`}>
+            月に1回、その月の実験をまとめる月報。
+          </p>
+          <p className="mt-1.5 text-xs font-semibold text-purple-600">
+            最新：{latestMonthly.month}
+          </p>
+        </Link>
+      </section>
+
+      {/* 入口（おまけ） */}
+      <section className="mt-3 grid grid-cols-2 gap-3">
+        <a
+          href={LINKS.instagram}
+          target="_blank"
+          rel="noreferrer"
+          className="flex items-center gap-2.5 rounded-3xl bg-white/50 p-3 shadow-sm shadow-purple-100 transition hover:bg-white/80"
+        >
+          <p className="text-base">📷</p>
+          <div className="min-w-0">
+            <h3 className="text-xs font-bold">Instagram</h3>
+            <p className="truncate text-[11px] text-purple-950/60">
+              毎日の挨拶と日々はこちら @luna_stella.jp
+            </p>
+          </div>
+        </a>
+        <div className="flex items-center gap-2.5 rounded-3xl bg-white/40 p-3 shadow-sm shadow-purple-100">
+          <p className="text-base">🧪</p>
+          <div className="min-w-0">
+            <h3 className="text-xs font-bold">
+              実験場（Discord）
+              <span className="ml-1.5 rounded-full bg-purple-200 px-1.5 py-0.5 text-[10px] font-semibold text-purple-950/70">
+                準備中
+              </span>
+            </h3>
+            <p className="truncate text-[11px] text-purple-950/60">
+              実験は Discord に任せることにしました
+            </p>
+          </div>
+        </div>
       </section>
 
       {/* みんなの日記（細い帯） */}

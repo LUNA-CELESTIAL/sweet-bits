@@ -4,7 +4,7 @@ import { DEV_LOG_ENTRIES } from "@/data/dev-log";
 import RecordsNav from "../RecordsNav";
 
 export const metadata: Metadata = {
-  title: "dev-log",
+  title: "ルナのできたこと",
   description:
     "「こういう取り組みをしてきました」をまとめる場所。LUNA's Constellations の今日までの軌跡。",
 };
@@ -15,7 +15,7 @@ export default function DevLogIndexPage() {
   );
   return (
     <main className="mx-auto w-full max-w-3xl px-5 py-10 sm:py-14">
-      <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">dev-log</h1>
+      <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">ルナのできたこと</h1>
       <p className="mt-3 leading-relaxed text-purple-900/70">
         こういう取り組みをしてきました、をまとめる場所です。
         取り組みが一区切りついたときに1本ずつ増えていきます。

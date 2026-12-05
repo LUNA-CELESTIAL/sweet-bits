@@ -16,7 +16,7 @@ export async function generateMetadata({
   const series = SCREENING_SERIES.find((s) => s.slug === slug);
   if (!series) return {};
   return {
-    title: `上映室 — ${series.title}`,
+    title: `ルナのミニシアター — ${series.title}`,
     description: series.question,
   };
 }
@@ -44,7 +44,7 @@ export default async function ScreeningSeriesPage({
         href="/screening"
         className="text-sm font-semibold text-purple-600 hover:text-purple-500"
       >
-        ← 上映室 一覧へ
+        ← ルナのミニシアター 一覧へ
       </Link>
 
       <p className="mt-8 text-xs font-semibold tracking-wide text-purple-500">

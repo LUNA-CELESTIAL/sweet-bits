@@ -102,13 +102,13 @@ export default function RootLayout({
               これまでの足跡（GitHub）
             </a>
             <Link href="/dev-log" className="hover:text-purple-700">
-              dev-log
+              ルナのできたこと
             </Link>
             <Link href="/monthly" className="hover:text-purple-700">
               今月の家
             </Link>
             <Link href="/screening" className="hover:text-purple-700">
-              上映室
+              ルナのミニシアター
             </Link>
             <Link href="/ayumi" className="hover:text-purple-700">
               あゆみ
