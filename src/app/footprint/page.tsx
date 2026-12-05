@@ -139,6 +139,9 @@ export default function FootprintPage() {
         コードを読んで、当時の雰囲気を再現してみたもの。
         本物そっくりではないけれど、こんな顔をしていたの。
       </p>
+      <p className="mt-3 text-sm leading-relaxed text-purple-900/60">
+        パネルの中の『初めての方へ』は、実際に押せるよ。簡易版だから、画像が本当に出てきたり、声が聞けたりはしないけれど、進み方と台詞は当時のままにしてあるの。
+      </p>
 
       {/* 再現パネル：旧トップページの雰囲気そのままに */}
       <div className="mt-8 select-none overflow-hidden rounded-3xl bg-[#020204] font-mono text-zinc-100 shadow-xl shadow-purple-200">
