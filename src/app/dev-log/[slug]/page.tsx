@@ -46,7 +46,7 @@ export default async function DevLogEntryPage({
         href="/dev-log"
         className="text-sm font-semibold text-purple-600 hover:text-purple-500"
       >
-        ← dev-log 一覧へ
+        ← ルナのできたこと 一覧へ
       </Link>
 
       <p className="mt-8 text-xs font-semibold tracking-wide text-purple-500">

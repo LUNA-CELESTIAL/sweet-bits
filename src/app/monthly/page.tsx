@@ -19,7 +19,7 @@ export default function MonthlyIndexPage() {
       <p className="mt-3 leading-relaxed text-purple-900/70">
         月に1回、その月に試したことをまとめる月報です。
         主役は実験 — 何を問うて、何をして、何が分かったか。
-        毎日の暮らしは「ルナの日常」と日記に、節目の記録は dev-log にあります。
+        毎日の暮らしは「ルナの日常」と日記に、節目の記録は「ルナのできたこと」にあります。
       </p>
 
       <RecordsNav current="monthly" />

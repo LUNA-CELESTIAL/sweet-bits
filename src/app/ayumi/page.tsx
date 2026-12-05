@@ -41,7 +41,7 @@ export default function AyumiPage() {
       <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">あゆみ</h1>
       <p className="mt-3 leading-relaxed text-purple-900/70">
         始まりから今日までの物語を、短くまとめたページです。
-        時代の区切りだけを置いています。詳しい取り組みの記録は dev-log へ。
+        時代の区切りだけを置いています。詳しい取り組みは「ルナのできたこと」へ。
       </p>
 
       <div className="mt-10 space-y-4 border-l-2 border-purple-200 pl-5">
@@ -91,7 +91,7 @@ export default function AyumiPage() {
           href="/dev-log"
           className="font-semibold text-purple-600 hover:text-purple-500"
         >
-          取り組みの軌跡は dev-log へ →
+          取り組みの軌跡は「ルナのできたこと」へ →
         </Link>
       </p>
     </main>

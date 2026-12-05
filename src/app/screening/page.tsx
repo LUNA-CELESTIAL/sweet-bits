@@ -3,15 +3,15 @@ import Link from "next/link";
 import { SCREENING_SERIES } from "@/data/screening";
 
 export const metadata: Metadata = {
-  title: "上映室",
+  title: "ルナのミニシアター",
   description:
-    "お家で上映している動画実験の紹介。シリーズごとに、問い・代表の1本・5本の記録・こだわり・直したい点をまとめています。",
+    "お家で上映している動画実験の紹介。シリーズごとに、問い・代表の1本・記録・こだわり・直したい点をまとめています。",
 };
 
 export default function ScreeningIndexPage() {
   return (
     <main className="mx-auto w-full max-w-2xl px-5 py-10 sm:py-14">
-      <h1 className="text-2xl font-bold sm:text-3xl">上映室</h1>
+      <h1 className="text-2xl font-bold sm:text-3xl">ルナのミニシアター</h1>
       <p className="mt-4 leading-[1.9] text-purple-950/80">
         お家（Discord）で作って上映している、5秒の動画実験の紹介です。
         シリーズごとに、確かめたかった「問い」、代表の1本、それぞれの記録と、
@@ -19,7 +19,7 @@ export default function ScreeningIndexPage() {
       </p>
 
       <div className="mt-10 space-y-5">
-        {SCREENING_SERIES.map((series) => (
+        {[...SCREENING_SERIES].reverse().map((series) => (
           <Link
             key={series.slug}
             href={`/screening/${series.slug}`}
