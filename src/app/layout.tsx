@@ -93,14 +93,9 @@ export default function RootLayout({
             >
               Instagram
             </a>
-            <a
-              href="https://github.com/LUNA-CELESTIAL/luna-tech-web"
-              target="_blank"
-              rel="noreferrer"
-              className="hover:text-purple-700"
-            >
-              これまでの足跡（GitHub）
-            </a>
+            <Link href="/footprint" className="hover:text-purple-700">
+              これまでの足跡
+            </Link>
             <Link href="/dev-log" className="hover:text-purple-700">
               ルナのできたこと
             </Link>
