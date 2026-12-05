@@ -94,7 +94,7 @@ export default function RootLayout({
               Instagram
             </a>
             <Link href="/footprint" className="hover:text-purple-700">
-              これまでの足跡
+              昔のお家
             </Link>
             <Link href="/dev-log" className="hover:text-purple-700">
               ルナのできたこと
