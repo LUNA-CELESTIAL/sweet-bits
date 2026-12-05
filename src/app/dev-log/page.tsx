@@ -22,7 +22,6 @@ export default function DevLogIndexPage() {
         誰がいつ見ても、今日までの軌跡が分かるように。
       </p>
 
-      <RoomNav current="dev-log" />
 
       <div className="mt-10 space-y-4 border-l-2 border-purple-200 pl-5">
         {entries.map((entry) => (
@@ -48,6 +47,7 @@ export default function DevLogIndexPage() {
           </Link>
         ))}
       </div>
+      <RoomNav current="dev-log" />
     </main>
   );
 }

@@ -22,7 +22,6 @@ export default function MonthlyIndexPage() {
         毎日の暮らしは「ルナの日常」と日記に、節目の記録は「ルナのできたこと」にあります。
       </p>
 
-      <RoomNav current="monthly" />
 
       <div className="mt-10 space-y-4 border-l-2 border-purple-200 pl-5">
         {entries.map((entry) => (
@@ -48,6 +47,7 @@ export default function MonthlyIndexPage() {
           </Link>
         ))}
       </div>
+      <RoomNav current="monthly" />
     </main>
   );
 }
