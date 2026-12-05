@@ -20,7 +20,6 @@ const ROOMS: { key: RoomKey; href: string; label: string; icon: string }[] = [
   { key: "monthly", href: "/monthly", label: "今月の家", icon: "🏠" },
   { key: "diary", href: "/diary", label: "みんなの日記", icon: "📓" },
   { key: "ayumi", href: "/ayumi", label: "あゆみ", icon: "📜" },
-  { key: "footprint", href: "/footprint", label: "これまでの足跡", icon: "👣" },
   { key: "korekara", href: "/korekara", label: "これから", icon: "🔭" },
   { key: "character", href: "/character", label: "メンバーに会いに行く", icon: "👋" },
 ];
