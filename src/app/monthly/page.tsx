@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { MONTHLY_ENTRIES } from "@/data/monthly";
-import RecordsNav from "../RecordsNav";
+import RoomNav from "../RoomNav";
 
 export const metadata: Metadata = {
   title: "今月の家",
@@ -22,7 +22,7 @@ export default function MonthlyIndexPage() {
         毎日の暮らしは「ルナの日常」と日記に、節目の記録は「ルナのできたこと」にあります。
       </p>
 
-      <RecordsNav current="monthly" />
+      <RoomNav current="monthly" />
 
       <div className="mt-10 space-y-4 border-l-2 border-purple-200 pl-5">
         {entries.map((entry) => (

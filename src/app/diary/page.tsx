@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import diary from "@/data/diary.json";
+import RoomNav from "../RoomNav";
 
 export const metadata: Metadata = {
   title: "みんなの日記",
@@ -59,6 +60,7 @@ export default function DiaryPage() {
           </div>
         </section>
       )}
+      <RoomNav current="diary" />
     </main>
   );
 }

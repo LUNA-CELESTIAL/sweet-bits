@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import RoomNav from "../RoomNav";
 
 export const metadata: Metadata = {
   title: "これから",
@@ -93,6 +94,7 @@ export default function KorekaraPage() {
           ここまでの物語は あゆみ へ →
         </Link>
       </p>
+      <RoomNav current="korekara" />
     </main>
   );
 }

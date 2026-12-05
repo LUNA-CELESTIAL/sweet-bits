@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DEV_LOG_ENTRIES } from "@/data/dev-log";
-import RecordsNav from "../RecordsNav";
+import RoomNav from "../RoomNav";
 
 export const metadata: Metadata = {
   title: "ルナのできたこと",
@@ -22,7 +22,7 @@ export default function DevLogIndexPage() {
         誰がいつ見ても、今日までの軌跡が分かるように。
       </p>
 
-      <RecordsNav current="dev-log" />
+      <RoomNav current="dev-log" />
 
       <div className="mt-10 space-y-4 border-l-2 border-purple-200 pl-5">
         {entries.map((entry) => (
