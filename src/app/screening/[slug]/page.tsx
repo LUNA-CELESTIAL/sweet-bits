@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SCREENING_SERIES } from "@/data/screening";
+import RoomNav from "../../RoomNav";
 
 export function generateStaticParams() {
   return SCREENING_SERIES.map((series) => ({ slug: series.slug }));
@@ -128,6 +129,7 @@ export default async function ScreeningSeriesPage({
           {series.verdict}
         </p>
       </section>
+      <RoomNav current="screening" />
     </main>
   );
 }

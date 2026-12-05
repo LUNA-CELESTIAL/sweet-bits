@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import RoomNav from "../RoomNav";
 
 export const metadata: Metadata = {
   title: "あゆみ",
@@ -94,6 +95,7 @@ export default function AyumiPage() {
           取り組みの軌跡は「ルナのできたこと」へ →
         </Link>
       </p>
+      <RoomNav current="ayumi" />
     </main>
   );
 }

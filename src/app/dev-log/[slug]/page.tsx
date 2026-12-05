@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { DEV_LOG_ENTRIES } from "@/data/dev-log";
+import RoomNav from "../../RoomNav";
 
 export function generateStaticParams() {
   return DEV_LOG_ENTRIES.map((entry) => ({ slug: entry.slug }));
@@ -95,6 +96,7 @@ export default async function DevLogEntryPage({
           </ul>
         </div>
       )}
+      <RoomNav current="dev-log" />
     </main>
   );
 }

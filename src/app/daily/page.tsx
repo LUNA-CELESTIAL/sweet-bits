@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import daily from "@/data/daily.json";
 import flower from "@/data/flower.json";
+import RoomNav from "../RoomNav";
 
 export const metadata: Metadata = {
   title: "ルナの日常",
@@ -62,6 +63,7 @@ export default function DailyPage() {
           写真を押すと、その日の投稿が開きます。毎日の挨拶（ストーリー）は Instagram で。
         </p>
       </section>
+      <RoomNav current="daily" />
     </main>
   );
 }

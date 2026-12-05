@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SCREENING_SERIES } from "@/data/screening";
+import RoomNav from "../RoomNav";
 
 export const metadata: Metadata = {
   title: "ルナのミニシアター",
@@ -53,6 +54,7 @@ export default function ScreeningIndexPage() {
           </Link>
         ))}
       </div>
+      <RoomNav current="screening" />
     </main>
   );
 }

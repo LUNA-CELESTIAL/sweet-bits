@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import MeetMembers from "./MeetMembers";
 import { AGENT_MEMBERS } from "@/data/agents";
+import RoomNav from "../RoomNav";
 
 export const metadata: Metadata = {
   title: "メンバーに会いに行く",
@@ -38,6 +39,7 @@ export default async function CharacterPage({
       <div className="mt-8">
         <MeetMembers initialId={initialId} />
       </div>
+      <RoomNav current="character" />
     </main>
   );
 }

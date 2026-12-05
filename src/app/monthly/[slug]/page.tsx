@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { MONTHLY_ENTRIES } from "@/data/monthly";
+import RoomNav from "../../RoomNav";
 
 export function generateStaticParams() {
   return MONTHLY_ENTRIES.map((entry) => ({ slug: entry.slug }));
@@ -137,6 +138,7 @@ export default async function MonthlyEntryPage({
           {entry.carry}
         </p>
       </section>
+      <RoomNav current="monthly" />
     </main>
   );
 }
