@@ -82,7 +82,7 @@ export default async function ScreeningSeriesPage({
       </section>
 
       <section className="mt-12">
-        <SectionTitle>5本の記録</SectionTitle>
+        <SectionTitle>{`${series.takes.length}本の記録`}</SectionTitle>
         <div className="mt-5 space-y-4">
           {series.takes.map((take) => (
             <article
