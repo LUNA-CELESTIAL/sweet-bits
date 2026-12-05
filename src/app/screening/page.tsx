@@ -14,7 +14,7 @@ export default function ScreeningIndexPage() {
       <h1 className="text-2xl font-bold sm:text-3xl">上映室</h1>
       <p className="mt-4 leading-[1.9] text-purple-950/80">
         お家（Discord）で作って上映している、5秒の動画実験の紹介です。
-        シリーズごとに、確かめたかった「問い」、代表の1本、5本それぞれの記録と、
+        シリーズごとに、確かめたかった「問い」、代表の1本、それぞれの記録と、
         作り方のこだわり、まだ直したい点をまとめています。
       </p>
 
