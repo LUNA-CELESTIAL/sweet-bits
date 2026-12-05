@@ -8,11 +8,19 @@ export interface MonthlyExperiment {
   learned: string; // 分かったこと
 }
 
+export interface MonthlyVideo {
+  webm: string; // 先に読む軽い方（VP9）
+  mp4: string; // 予備（H.264）
+  poster: string; // 再生前に見える1枚
+  caption: string;
+}
+
 export interface MonthlyEntry {
   slug: string; // "2026-11"
   month: string; // "2026年11月"
   headline: string; // ひとことで言うと
   summary: string; // 一覧に出す1行
+  video?: MonthlyVideo; // その月の実験の様子（任意、音声なし）
   experiments: MonthlyExperiment[];
   milestones: string[]; // 節目（日付入りの1行ずつ）
   flowerSeason: string; // お花と季節
@@ -26,6 +34,13 @@ export const MONTHLY_ENTRIES: MonthlyEntry[] = [
     headline: "家ができて、暮らしと実験が始まった月。",
     summary:
       "新しいお家が開いて、毎日の暮らしと実験が回り始めた最初の月。試着の型が決まって、種の車輪が回り始めた。",
+    video: {
+      webm: "/video/azato01.webm",
+      mp4: "/video/azato01.mp4",
+      poster: "/video/azato01-poster.jpg",
+      caption:
+        "11月の実験から — あざとかわいい編の1本。等身大の元絵＋衣装の動画レーンで作った5秒（音声なし）。",
+    },
     experiments: [
       {
         title: "試着の型を探す",
