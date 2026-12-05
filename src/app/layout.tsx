@@ -104,6 +104,9 @@ export default function RootLayout({
             <Link href="/dev-log" className="hover:text-purple-700">
               dev-log
             </Link>
+            <Link href="/monthly" className="hover:text-purple-700">
+              今月の家
+            </Link>
             <Link href="/ayumi" className="hover:text-purple-700">
               あゆみ
             </Link>
