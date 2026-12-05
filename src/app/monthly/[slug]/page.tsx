@@ -54,6 +54,25 @@ export default async function MonthlyEntryPage({
         {entry.headline}
       </h1>
 
+      {entry.video && (
+        <figure className="mt-8">
+          <video
+            className="w-full rounded-3xl shadow-md shadow-purple-100"
+            autoPlay
+            muted
+            loop
+            playsInline
+            poster={entry.video.poster}
+          >
+            <source src={entry.video.webm} type="video/webm" />
+            <source src={entry.video.mp4} type="video/mp4" />
+          </video>
+          <figcaption className="mt-2.5 text-xs leading-relaxed text-purple-950/55">
+            {entry.video.caption}
+          </figcaption>
+        </figure>
+      )}
+
       <h2 className="mt-12 text-sm font-bold tracking-[0.2em] text-purple-500">
         今月の実験
       </h2>
