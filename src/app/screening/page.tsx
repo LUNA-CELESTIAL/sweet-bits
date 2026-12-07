@@ -10,6 +10,10 @@ export const metadata: Metadata = {
 };
 
 export default function ScreeningIndexPage() {
+  const ordered = [...SCREENING_SERIES].reverse();
+  const nowShowing = ordered.slice(0, 3);
+  const pastShowings = ordered.slice(3);
+
   return (
     <main className="mx-auto w-full max-w-2xl px-5 py-10 sm:py-14">
       <h1 className="text-2xl font-bold sm:text-3xl">ルナのミニシアター</h1>
@@ -19,8 +23,14 @@ export default function ScreeningIndexPage() {
         作り方のこだわり、まだ直したい点をまとめています。
       </p>
 
-      <div className="mt-10 space-y-5">
-        {[...SCREENING_SERIES].reverse().map((series) => (
+      <div className="mt-10 flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+        <h2 className="text-[17px] font-bold">🎬 いま上映中</h2>
+        <p className="text-xs text-purple-950/60">
+          最新の実験は、大きく置いています
+        </p>
+      </div>
+      <div className="mt-5 space-y-5">
+        {nowShowing.map((series) => (
           <Link
             key={series.slug}
             href={`/screening/${series.slug}`}
@@ -38,9 +48,9 @@ export default function ScreeningIndexPage() {
               <p className="text-xs font-semibold tracking-wide text-purple-500">
                 {series.period}
               </p>
-              <h2 className="mt-1.5 text-lg font-bold leading-snug">
+              <h3 className="mt-1.5 text-lg font-bold leading-snug">
                 {series.title}
-              </h2>
+              </h3>
               <p className="mt-2 leading-[1.85] text-purple-950/75">
                 {series.question}
               </p>
@@ -51,6 +61,45 @@ export default function ScreeningIndexPage() {
                 </span>
               </p>
             </div>
+          </Link>
+        ))}
+      </div>
+
+      <div className="mt-10 flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+        <h2 className="text-[17px] font-bold">🎞 これまでの上映</h2>
+        <p className="text-xs text-purple-950/60">
+          終わったシリーズも、小さく残しています
+        </p>
+      </div>
+      <div className="mt-4 space-y-2.5">
+        {pastShowings.map((series) => (
+          <Link
+            key={series.slug}
+            href={`/screening/${series.slug}`}
+            className="group flex items-center gap-3.5 rounded-2xl bg-white/65 p-2.5 pr-3.5 shadow-sm transition hover:bg-white/90"
+          >
+            {series.video && (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                src={series.video.poster}
+                alt={series.title}
+                className="aspect-video w-[88px] flex-none rounded-[10px] object-cover sm:w-[104px]"
+              />
+            )}
+            <div className="min-w-0 flex-1">
+              <p className="text-[11px] font-semibold tracking-wide text-purple-500">
+                {series.period}
+              </p>
+              <h3 className="mt-0.5 text-[15px] font-bold leading-snug">
+                {series.title}
+              </h3>
+              <p className="mt-0.5 truncate text-[13px] leading-relaxed text-purple-950/70">
+                {series.question}
+              </p>
+            </div>
+            <span className="flex-none text-sm font-semibold text-purple-600 transition-transform group-hover:translate-x-1">
+              →
+            </span>
           </Link>
         ))}
       </div>
