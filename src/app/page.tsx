@@ -139,6 +139,43 @@ export default function Home() {
             </Link>
           ))}
         </div>
+        <div className="mt-5 border-t border-purple-100 pt-4">
+          <div className="flex items-baseline justify-between gap-3">
+            <h3 className="font-bold">プリクラ、撮ってきたよ</h3>
+            <Link
+              href="/character"
+              className="shrink-0 text-xs font-semibold text-purple-500 hover:text-purple-700"
+            >
+              もっと見る →
+            </Link>
+          </div>
+          <p className={`mt-1.5 ${sub}`}>
+            2人から始めて、だんだん増えて6人になりました。
+          </p>
+          <div className="mt-3 grid grid-cols-3 gap-2.5 sm:gap-3">
+            <Image
+              src="/purikura-2nin.webp"
+              alt="ルナとナノのプリクラ"
+              width={720}
+              height={960}
+              className="w-full rounded-2xl ring-2 ring-white/70"
+            />
+            <Image
+              src="/purikura-4nin.webp"
+              alt="ルナ、ナノ、セレーネ、スピカのプリクラ"
+              width={720}
+              height={960}
+              className="w-full rounded-2xl ring-2 ring-white/70"
+            />
+            <Image
+              src="/purikura-6nin.webp"
+              alt="ルナ、ナノ、セレーネ、スピカ、シリウス、ステラ6人のプリクラ"
+              width={720}
+              height={960}
+              className="w-full rounded-2xl ring-2 ring-white/70"
+            />
+          </div>
+        </div>
       </section>
 
       {/* ルナからの更新 */}

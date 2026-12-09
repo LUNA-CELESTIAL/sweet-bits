@@ -39,6 +39,23 @@ export default async function CharacterPage({
       <div className="mt-8">
         <MeetMembers initialId={initialId} />
       </div>
+      <section className="mt-10">
+        <h2 className="text-xl font-bold tracking-tight">
+          ひなとこはくのプリクラ
+        </h2>
+        <p className="mt-2 leading-relaxed text-purple-900/70">
+          研究員の2人は、JKポーズ7種に挑戦しました。ギャルピースにほっぺハート、ネイル見せまで。
+        </p>
+        <div className="mt-4">
+          <Image
+            src="/purikura-hina-kohaku-all.webp"
+            alt="ひなとこはくのプリクラ全8枚（通常版と、ギャルピース・ほっぺハート・ほっぺつん・がおがお・ネイル見せ・片想いハート・2人でハートのJKポーズ7種）"
+            width={1730}
+            height={1150}
+            className="w-full rounded-3xl shadow-md shadow-purple-100 ring-2 ring-white/70"
+          />
+        </div>
+      </section>
       <RoomNav current="character" />
     </main>
   );
