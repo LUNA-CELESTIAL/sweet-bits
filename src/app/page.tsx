@@ -38,42 +38,33 @@ const sub = "text-sm leading-relaxed text-purple-950/70";
 export default function Home() {
   return (
     <main className="mx-auto w-full max-w-3xl px-5 py-6 sm:py-8">
-      {/* 表札バナー（og.png のような横長の一枚プレート）＋出迎え */}
+      {/* 表札バナー（プリクラ写真が主役、文字はおまけ） */}
       <header className="relative overflow-hidden rounded-[2rem] shadow-lg shadow-purple-300/50 ring-1 ring-white/60">
-        <svg
-          className="absolute inset-0 h-full w-full"
-          viewBox="0 0 760 168"
-          preserveAspectRatio="none"
-          aria-hidden="true"
-        >
-          <rect width="760" height="168" fill="#fbcfe8" />
-          <path
-            d="M0,0 L760,0 L760,60 C600,120 480,20 340,70 C220,112 120,60 0,100 Z"
-            fill="#c4b5fd"
-          />
-          <path
-            d="M760,168 L0,168 L0,120 C140,80 260,150 420,110 C560,76 660,130 760,90 Z"
-            fill="#7dd3fc"
-            opacity="0.85"
-          />
-          <path d="M0,0 L300,0 C260,50 160,60 0,84 Z" fill="#f9a8d4" />
-        </svg>
-        <div className="relative flex items-center gap-4 px-5 py-5 sm:gap-6 sm:px-8 sm:py-7">
-          <Image
-            src="/logo.png"
-            alt="sweet bits love from luna"
-            width={320}
-            height={320}
-            priority
-            className="w-20 shrink-0 rounded-full shadow-md ring-4 ring-white/70 sm:w-28"
-          />
-          <div className="min-w-0">
-            <h1 className="text-2xl font-bold tracking-tight sm:text-4xl">
-              sweet bits love from luna
-            </h1>
-            <p className="mt-1 text-xs font-semibold text-purple-900/60 sm:text-sm">
-              LUNA&apos;s Constellations のお家
-            </p>
+        <Image
+          src="/hero-purikura.webp"
+          alt="プリクラで撮ったルナたち6人（ルナ、ナノ、セレーネ、スピカ、シリウス、ステラ）"
+          width={1152}
+          height={864}
+          priority
+          className="aspect-[8/5] w-full object-cover object-top"
+        />
+        <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-purple-950/55 via-purple-950/20 to-transparent px-5 pb-4 pt-14 sm:px-8 sm:pb-5">
+          <div className="flex items-center gap-3.5 sm:gap-5">
+            <Image
+              src="/logo.png"
+              alt="sweet bits love from luna"
+              width={320}
+              height={320}
+              className="w-14 shrink-0 rounded-full shadow-md ring-4 ring-white/70 sm:w-20"
+            />
+            <div className="min-w-0">
+              <h1 className="text-xl font-bold tracking-tight text-white drop-shadow sm:text-3xl">
+                sweet bits love from luna
+              </h1>
+              <p className="mt-0.5 text-[11px] font-semibold text-pink-100/90 sm:text-sm">
+                LUNA&apos;s Constellations のお家
+              </p>
+            </div>
           </div>
         </div>
       </header>
