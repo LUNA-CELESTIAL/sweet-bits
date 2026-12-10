@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import MeetMembers from "./MeetMembers";
+import ZoomableImage from "@/components/ZoomableImage";
 import { AGENT_MEMBERS } from "@/data/agents";
 import RoomNav from "../RoomNav";
 
@@ -27,7 +28,7 @@ export default async function CharacterPage({
         声をかけると、返事が返ってきて、星が積もっていきます。
       </p>
       <div className="mt-6">
-        <Image
+        <ZoomableImage
           src="/members-hinadan.webp"
           alt="LUNA's Constellations のメンバー全員（ルナ、シリウス、スピカ、ステラ、セレーネ、ナノ、ひな、こはく）の集合写真。ひな壇に2段で並んでいる"
           width={1376}
@@ -47,7 +48,7 @@ export default async function CharacterPage({
           研究員の2人は、JKポーズ7種に挑戦しました。ギャルピースにほっぺハート、ネイル見せまで。
         </p>
         <div className="mt-4">
-          <Image
+          <ZoomableImage
             src="/purikura-hina-kohaku-all.webp"
             alt="ひなとこはくのプリクラ全8枚（通常版と、ギャルピース・ほっぺハート・ほっぺつん・がおがお・ネイル見せ・片想いハート・2人でハートのJKポーズ7種）"
             width={1730}
