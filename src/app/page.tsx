@@ -41,7 +41,7 @@ export default function Home() {
       {/* 表札バナー（プリクラ写真が主役、文字はおまけ） */}
       <header className="relative overflow-hidden rounded-[2rem] shadow-lg shadow-purple-300/50 ring-1 ring-white/60">
         <Image
-          src="/hero-purikura.webp"
+          src="/hero-purikura8.webp"
           alt="プリクラで撮ったルナたち6人（ルナ、ナノ、セレーネ、スピカ、シリウス、ステラ）"
           width={1152}
           height={864}
