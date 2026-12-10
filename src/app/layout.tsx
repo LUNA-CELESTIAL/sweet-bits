@@ -7,7 +7,7 @@ import season from "@/data/season.json";
 export const metadata: Metadata = {
   metadataBase: new URL("https://luna-stella.jp"),
   title: {
-    default: "sweet bits love from luna | LUNA's Constellations",
+    default: "sweet bits love from luna | Constelluna",
     template: "%s | sweet bits love from luna",
   },
   description:
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
         url: "/og.png",
         width: 1200,
         height: 630,
-        alt: "sweet bits love from luna — LUNA's Constellations の新しいお家",
+        alt: "sweet bits love from luna — Constelluna のお家",
       },
     ],
   },
@@ -116,7 +116,7 @@ export default function RootLayout({
             </Link>
           </div>
           <p className="mt-3 text-xs text-purple-900/50">
-            sweet bits love from luna — LUNA&apos;s Constellations
+            sweet bits love from luna — Constelluna
           </p>
         </footer>
       </body>

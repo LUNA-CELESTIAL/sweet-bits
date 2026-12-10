@@ -5,7 +5,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "会社情報",
   description:
-    "合同会社 LUNA Stella（ルナ・ステラ・コンステレーションズ・ラボ）の組織概要。LUNA's Constellations のお家を運営しています。",
+    "合同会社 LUNA Stella（ルナ・ステラ）の組織概要。Constelluna のお家を運営しています。",
 };
 
 const CREW = [
@@ -45,7 +45,7 @@ export default function CompanyPage() {
       <div className="rounded-3xl bg-white/80 p-6 shadow-md shadow-purple-100 sm:p-10">
         <div className="border-b border-purple-100 pb-6 text-center">
           <h1 className="text-2xl font-bold tracking-tight">
-            LUNA&apos;s Constellations Lab
+            Constelluna
           </h1>
           <p className="mt-2 text-sm text-purple-900/60">
             組織概要・アイデンティティの足跡

@@ -1,6 +1,6 @@
 # sweet bits love from luna
 
-LUNA's Constellations の新しいお家です。luna-stella.jp の軽量版として作っています。
+Constelluna のお家です。luna-stella.jp の軽量版として作っています。
 
 ## このお家の考え方
 
