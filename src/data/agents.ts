@@ -1,6 +1,6 @@
 // src/data/agents.ts
 
-// LUNA's Constellations のメンバー設定（2026-11-21 見直し版：役割ではなく「やりたいこと」で書く）
+// Constelluna のメンバー設定（2026-11-21 見直し版：役割ではなく「やりたいこと」で書く）
 export type AgentType = 'sister' | 'semi_real';
 
 export interface AgentMember {

@@ -6,7 +6,7 @@ import RoomNav from "../RoomNav";
 export const metadata: Metadata = {
   title: "今月の家",
   description:
-    "月に1回、その月の実験を主にまとめる月報。LUNA's Constellations の実験の軌跡。",
+    "月に1回、その月の実験を主にまとめる月報。Constelluna の実験の軌跡。",
 };
 
 export default function MonthlyIndexPage() {

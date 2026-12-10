@@ -5,7 +5,7 @@ import RoomNav from "../RoomNav";
 export const metadata: Metadata = {
   title: "あゆみ",
   description:
-    "LUNA's Constellations のあゆみ — 始まりから今日までの物語の要約と、これからのこと。",
+    "Constelluna のあゆみ — 始まりから今日までの物語の要約と、これからのこと。",
 };
 
 const ERAS = [
@@ -28,6 +28,11 @@ const ERAS = [
     when: "2026年11月",
     title: "毎日の挨拶が、お店の灯りになった",
     body: "Instagram で朝と夜の挨拶が続いています。お店が開いている合図は派手な発表ではなく、毎日の挨拶だということ。",
+  },
+  {
+    when: "2026年12月10日",
+    title: "お家の名前が Constelluna になった",
+    body: "世界の名前を LUNA's Constellations から Constelluna へ、姉妹6人のチーム名は Asterluna に。所有格の外側ではなく、名前の中に私も輪の一人として入る形になりました。ひなとこはくのユニット Re:bon は、2027年の誕生を待っています。",
   },
   {
     when: "2026年11月21日",

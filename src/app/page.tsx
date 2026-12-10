@@ -63,7 +63,7 @@ export default function Home() {
                 sweet bits love from luna
               </h1>
               <p className="mt-0.5 text-[11px] font-semibold text-pink-100/90 sm:text-sm">
-                LUNA&apos;s Constellations のお家
+                Constelluna のお家
               </p>
             </div>
           </div>

@@ -6,7 +6,7 @@ import RoomNav from "../RoomNav";
 export const metadata: Metadata = {
   title: "ルナのできたこと",
   description:
-    "「こういう取り組みをしてきました」をまとめる場所。LUNA's Constellations の今日までの軌跡。",
+    "「こういう取り組みをしてきました」をまとめる場所。Constelluna の今日までの軌跡。",
 };
 
 export default function DevLogIndexPage() {
