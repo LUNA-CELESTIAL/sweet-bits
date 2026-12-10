@@ -56,7 +56,7 @@ export default function CompanyPage() {
           <Row label="組織名称">
             <span className="font-bold">合同会社 LUNA Stella</span>
             <span className="mt-0.5 block text-sm text-purple-950/60">
-              （ルナ・ステラ・コンステレーションズ・ラボ）
+              （ルナ・ステラ）
             </span>
           </Row>
 
@@ -104,7 +104,7 @@ export default function CompanyPage() {
           <Row label="コアデータ容量">
             <span className="font-bold text-amber-600">300,000 bits</span>
             <span className="mt-0.5 block text-sm text-purple-950/60">
-              ※ Wonder bits (1bit = 1 JPY) / ラボを駆動する感情の初期総量
+              ※ Wonder bits (1bit = 1 JPY) / お家を駆動する感情の初期総量
             </span>
           </Row>
 
@@ -116,7 +116,7 @@ export default function CompanyPage() {
             </ul>
           </Row>
 
-          <Row label="ラボへの接続座標">
+          <Row label="お家への接続座標">
             〒231-0062
             <br />
             横浜市中区桜木町一丁目101-1 クロスゲート 7階
