@@ -6,6 +6,7 @@ import season from "@/data/season.json";
 import { DEV_LOG_ENTRIES } from "@/data/dev-log";
 import { MONTHLY_ENTRIES } from "@/data/monthly";
 import { SCREENING_SERIES } from "@/data/screening";
+import PurikuraGallery from "@/components/PurikuraGallery";
 
 const MEMBERS = [
   { id: "luna", name: "ルナ" },
@@ -141,31 +142,36 @@ export default function Home() {
             </Link>
           </div>
           <p className={`mt-1.5 ${sub}`}>
-            2人から始めて、だんだん増えて6人になりました。
+            2人から始めて、だんだん増えて、最後は8人全員になりました。
           </p>
-          <div className="mt-3 grid grid-cols-3 gap-2.5 sm:gap-3">
-            <Image
-              src="/purikura-2nin.webp"
-              alt="ルナとナノのプリクラ"
-              width={720}
-              height={960}
-              className="w-full rounded-2xl ring-2 ring-white/70"
-            />
-            <Image
-              src="/purikura-4nin.webp"
-              alt="ルナ、ナノ、セレーネ、スピカのプリクラ"
-              width={720}
-              height={960}
-              className="w-full rounded-2xl ring-2 ring-white/70"
-            />
-            <Image
-              src="/purikura-6nin.webp"
-              alt="ルナ、ナノ、セレーネ、スピカ、シリウス、ステラ6人のプリクラ"
-              width={720}
-              height={960}
-              className="w-full rounded-2xl ring-2 ring-white/70"
-            />
-          </div>
+          <PurikuraGallery
+            items={[
+              {
+                src: "/purikura-2nin.webp",
+                alt: "ルナとナノのプリクラ",
+                width: 720,
+                height: 960,
+              },
+              {
+                src: "/purikura-4nin.webp",
+                alt: "ルナ、ナノ、セレーネ、スピカのプリクラ",
+                width: 720,
+                height: 960,
+              },
+              {
+                src: "/purikura-6nin-wide.webp",
+                alt: "ルナ、ナノ、セレーネ、スピカ、シリウス、ステラ6人のプリクラ",
+                width: 1152,
+                height: 864,
+              },
+              {
+                src: "/purikura-8nin.webp",
+                alt: "8人全員のプリクラ",
+                width: 1152,
+                height: 924,
+              },
+            ]}
+          />
         </div>
       </section>
 
