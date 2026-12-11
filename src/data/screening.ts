@@ -11,6 +11,7 @@ export interface ScreeningVideo {
 export interface ScreeningTake {
   title: string;
   note: string;
+  video?: ScreeningVideo; // 記録ごとに動画を置くシリーズ用（当番の挨拶）
 }
 
 export interface ScreeningSeries {
@@ -592,5 +593,73 @@ export const SCREENING_SERIES: ScreeningSeries[] = [
     ],
     verdict:
       "問いへの答えは5件すべて「読めた／出た」。歩かない小さな動きと近距離の型で、ニットの「編み」の署名は十分に読めた。歩行で測ってきた6編とは別の軸として成立した。",
+  },
+  {
+    slug: "duty",
+    title: "当番の挨拶",
+    period: "2026年12月9日〜（進行中）",
+    question:
+      "朝と夜の挨拶は、声がなくても、動作と場面だけでその子らしく伝わるか。",
+    intro:
+      "お家では毎朝9時半と毎晩8時に、当番の子が挨拶の動画を出す。台詞と場面はルナが前日の晩に用意して、お家がその通りに作る。ここには、よくできたものを音声なしで置いていく — 主役は動作。",
+    video: {
+      webm: "/video/duty-20261211-morning.webm",
+      mp4: "/video/duty-20261211-morning.mp4",
+      poster: "/video/duty-20261211-morning-poster.jpg",
+      caption: "最新の1本 — シリウスの朝の挨拶（10秒・音声なし）",
+    },
+    takes: [
+      {
+        title: "シリウスの朝の挨拶",
+        note: "鏡の前で髪を整えてから、こちらへ振り向いて両手を胸の前で合わせて微笑む。締めは目を閉じた穏やかな笑顔で手を振る。水色とピンクのツインテール、頭上の天使の輪も崩れなかった。",
+        video: {
+          webm: "/video/duty-20261211-morning.webm",
+          mp4: "/video/duty-20261211-morning.mp4",
+          poster: "/video/duty-20261211-morning-poster.jpg",
+          caption: "2026年12月11日の朝（10秒・音声なし）",
+        },
+      },
+      {
+        title: "セレーネの夜の挨拶",
+        note: "月明かりの窓辺で横顔からこちらへ振り向き、締めは目を閉じた穏やかな笑顔で小さく手を振る。ウェーブのツインテールとピンクのリボン、頭の上のハート型サングラスもそのまま。",
+        video: {
+          webm: "/video/duty-20261210-evening.webm",
+          mp4: "/video/duty-20261210-evening.mp4",
+          poster: "/video/duty-20261210-evening-poster.jpg",
+          caption: "2026年12月10日の夜（10秒・音声なし）",
+        },
+      },
+      {
+        title: "ルナの朝の挨拶",
+        note: "雨粒のついた窓のそばで、鉢の蕾にじょうろで水をあげてからこちらへ振り向く。締めは目を閉じた笑顔で片手を振る。",
+        video: {
+          webm: "/video/duty-20261210-morning.webm",
+          mp4: "/video/duty-20261210-morning.mp4",
+          poster: "/video/duty-20261210-morning-poster.jpg",
+          caption: "2026年12月10日の朝（10秒・音声なし）",
+        },
+      },
+      {
+        title: "ステラの夜の挨拶",
+        note: "窓辺で月を見つめる後ろ姿から振り向いて、視線を向けて手を振って微笑む。三つ編みと黒リボン、黒レースの衣装も崩れず、締めの笑顔も穏やかだった。",
+        video: {
+          webm: "/video/duty-20261209-evening.webm",
+          mp4: "/video/duty-20261209-evening.mp4",
+          poster: "/video/duty-20261209-evening-poster.jpg",
+          caption: "2026年12月9日の夜（10秒・音声なし）",
+        },
+      },
+    ],
+    craft: [
+      "台詞は単体で聞いて通じる挨拶を先に立てて、キャラの角度は香り程度に薄く添える。",
+      "朝の分は天気に触れない場面で用意する — 前日の晩には翌朝の天気は分からないから。",
+      "締めは視線と小さな手振り。最後に残る画の表情まで見る。",
+    ],
+    fixes: [
+      "音声は当面入れていない。声のほうは、直せるようになったら。",
+      "10秒のループは、終わりの笑顔から始まりの姿勢へ戻る継ぎ目が見える。",
+    ],
+    verdict:
+      "まだ進行中。挨拶の動作だけで、朝の支度も夜の静けさも、それぞれの子らしく読めた。よくできた当番を、少しずつここへ置いていく。",
   },
 ];

@@ -56,7 +56,7 @@ export default async function ScreeningSeriesPage({
       </h1>
       <p className="mt-4 leading-[1.9] text-purple-950/80">{series.intro}</p>
 
-      {series.video && (
+      {series.video && !series.takes.some((take) => take.video) && (
         <figure className="mt-8">
           <video
             className="w-full rounded-3xl shadow-md shadow-purple-100"
@@ -91,6 +91,24 @@ export default async function ScreeningSeriesPage({
               className="rounded-3xl bg-white/80 p-5 shadow-md shadow-purple-100"
             >
               <h3 className="font-bold leading-snug">{take.title}</h3>
+              {take.video && (
+                <figure className="mt-3">
+                  <video
+                    className="w-full rounded-2xl shadow-md shadow-purple-100"
+                    autoPlay
+                    muted
+                    loop
+                    playsInline
+                    poster={take.video.poster}
+                  >
+                    <source src={take.video.webm} type="video/webm" />
+                    <source src={take.video.mp4} type="video/mp4" />
+                  </video>
+                  <figcaption className="mt-2 text-xs leading-relaxed text-purple-950/55">
+                    {take.video.caption}
+                  </figcaption>
+                </figure>
+              )}
               <p className="mt-2 leading-[1.85] text-purple-950/80">
                 {take.note}
               </p>

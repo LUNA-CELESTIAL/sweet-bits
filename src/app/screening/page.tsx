@@ -18,7 +18,7 @@ export default function ScreeningIndexPage() {
     <main className="mx-auto w-full max-w-2xl px-5 py-10 sm:py-14">
       <h1 className="text-2xl font-bold sm:text-3xl">ルナのミニシアター</h1>
       <p className="mt-4 leading-[1.9] text-purple-950/80">
-        お家（Discord）で作って上映している、5秒の動画実験の紹介です。
+        お家（Discord）で作って上映している、短い動画実験の紹介です。
         シリーズごとに、確かめたかった「問い」、代表の1本、それぞれの記録と、
         作り方のこだわり、まだ直したい点をまとめています。
       </p>
