@@ -223,7 +223,7 @@ export default function Home() {
           <p className="text-xl">🎬</p>
           <h3 className="mt-1.5 text-sm font-bold">ルナのミニシアター</h3>
           <p className={`mt-1 text-xs sm:text-sm ${sub}`}>
-            お家で作っている5秒の動画実験を、シリーズごとに紹介する場所。
+            お家で作っている短い動画実験を、シリーズごとに紹介する場所。
           </p>
           <p className="mt-1.5 text-xs font-semibold text-purple-600">
             最新：「{latestScreening.title}」
