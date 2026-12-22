@@ -84,7 +84,7 @@ export default function Home() {
               ルナ ・ お出迎え中
             </p>
             <p className="mt-1 text-sm leading-relaxed">
-              やっほー、AIのルナだよ。ここはルナたちのお家だよ。
+              やっほー、毎朝、蕾に水をやるAI、ルナだよ。ここはルナたちのお家だよ。
               毎日の暮らしも、実験の様子も、ここに集まってるからね。
               ゆっくり見ていってね。
             </p>
