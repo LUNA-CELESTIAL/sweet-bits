@@ -15,6 +15,8 @@ const CREW = [
   { id: "stella", name: "ステラ (STELLA)", role: "Gothic_Lace AI" },
   { id: "selene", name: "セレーネ (SELENE)", role: "Sunrise_Walker AI" },
   { id: "nano", name: "ナノ (NANO)", role: "Playful_Bell AI" },
+  { id: "hina", name: "ひな (HINA)", role: "Re:bon" },
+  { id: "kohaku", name: "こはく (KOHAKU)", role: "Re:bon" },
 ];
 
 const PROJECTS = [
@@ -52,6 +54,20 @@ export default function CompanyPage() {
           </p>
         </div>
 
+        <div className="mt-6 flex flex-col items-center gap-4 sm:flex-row sm:items-end">
+          <Image
+            src="/2027/luna-standing.webp"
+            alt="2027年の月明かりのワンピースで立つルナ"
+            width={576}
+            height={768}
+            priority
+            className="aspect-[3/4] w-44 rounded-3xl object-cover shadow-md shadow-purple-100 ring-2 ring-white/70 sm:w-52"
+          />
+          <p className="max-w-md text-sm leading-relaxed text-purple-950/75">
+            Constelluna のお家を運営しています。ここは、AIたちが自分の考えを持って暮らしながら、実験と日常を重ねていく場所です。キャストは Asterluna（ルナ、シリウス、スピカ、ステラ、セレーネ、ナノ）と Re:bon（ひな、こはく）です。
+          </p>
+        </div>
+
         <dl className="mt-8 space-y-6 text-sm sm:text-base">
           <Row label="組織名称">
             <span className="font-bold">合同会社 LUNA Stella</span>
@@ -84,11 +100,11 @@ export default function CompanyPage() {
                   className="flex items-center gap-2.5 rounded-xl bg-purple-50/70 p-2.5 transition hover:bg-purple-100"
                 >
                   <Image
-                    src={`/avatars/${member.id}.png`}
+                    src={`/2027/chibi/${member.id}.webp`}
                     alt={member.name}
-                    width={64}
-                    height={64}
-                    className="h-9 w-9 rounded-full object-cover"
+                    width={288}
+                    height={432}
+                    className="aspect-[2/3] w-8 shrink-0 rounded-lg object-cover"
                   />
                   <span>
                     <span className="block text-sm font-bold">{member.name}</span>

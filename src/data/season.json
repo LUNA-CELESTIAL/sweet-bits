@@ -1,11 +1,11 @@
 {
-  "accent": "amber",
-  "label": "晩秋から初冬へ",
-  "motif": "🍂",
-  "note": "日没は16時半ごろ、朝の空気は冬の手前",
+  "accent": "rose",
+  "label": "新春",
+  "motif": "🎍",
+  "note": "振袖で迎春、年の始まりの朝",
   "palette": {
-    "from": "#fbe3c5",
-    "via": "#f3cfd8",
-    "to": "#c3cfe8"
+    "from": "#fde8ec",
+    "via": "#fdf3e3",
+    "to": "#dcebf7"
   }
 }
