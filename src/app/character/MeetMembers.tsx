@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import { AGENT_MEMBERS, type AgentMember } from "@/data/agents";
 
-const ORDER = ["luna", "spica", "sirius", "stella", "selene", "nano", "hina", "kohaku"];
+const ORDER = ["luna", "sirius", "spica", "stella", "selene", "nano", "hina", "kohaku"];
 
 interface Session {
   line: string;
@@ -114,9 +114,9 @@ export default function MeetMembers({ initialId }: { initialId: string }) {
               <Image
                 src={m.avatar}
                 alt={m.name}
-                width={96}
-                height={96}
-                className={`h-14 w-14 rounded-full object-cover sm:h-16 sm:w-16 ${
+                width={288}
+                height={432}
+                className={`aspect-[2/3] w-11 rounded-xl object-cover sm:w-14 ${
                   active ? "ring-4 ring-purple-400" : "ring-2 ring-white/70"
                 }`}
               />
@@ -136,11 +136,11 @@ export default function MeetMembers({ initialId }: { initialId: string }) {
       <section className="mt-6 rounded-3xl bg-white/80 p-5 shadow-md shadow-purple-100 sm:p-6">
         <div className="flex items-center gap-4">
           <Image
-            src={member.avatar}
-            alt={member.name}
-            width={160}
-            height={160}
-            className="h-20 w-20 rounded-full object-cover sm:h-24 sm:w-24"
+            src={`/2027/dynamic/${member.id}.webp`}
+            alt={`${member.name}の2027年の躍動ポーズ`}
+            width={432}
+            height={576}
+            className="aspect-[3/4] w-28 shrink-0 rounded-2xl object-cover shadow-sm sm:w-36"
           />
           <div>
             <h2 className="text-xl font-bold">

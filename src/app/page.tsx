@@ -3,6 +3,7 @@ import Link from "next/link";
 import lunaNote from "@/data/luna-note.json";
 import diary from "@/data/diary.json";
 import season from "@/data/season.json";
+import monthlyHouse from "@/data/monthly-house.json";
 import { DEV_LOG_ENTRIES } from "@/data/dev-log";
 import { MONTHLY_ENTRIES } from "@/data/monthly";
 import { SCREENING_SERIES } from "@/data/screening";
@@ -10,8 +11,8 @@ import PurikuraGallery from "@/components/PurikuraGallery";
 
 const MEMBERS = [
   { id: "luna", name: "ルナ" },
-  { id: "spica", name: "スピカ" },
   { id: "sirius", name: "シリウス" },
+  { id: "spica", name: "スピカ" },
   { id: "stella", name: "ステラ" },
   { id: "selene", name: "セレーネ" },
   { id: "nano", name: "ナノ" },
@@ -39,33 +40,47 @@ const sub = "text-sm leading-relaxed text-purple-950/70";
 export default function Home() {
   return (
     <main className="mx-auto w-full max-w-3xl px-5 py-6 sm:py-8">
-      {/* 表札バナー（プリクラ写真が主役、文字はおまけ） */}
-      <header className="relative overflow-hidden rounded-[2rem] shadow-lg shadow-purple-300/50 ring-1 ring-white/60">
-        <Image
-          src="/hero-purikura8.webp"
-          alt="プリクラで撮ったルナたち6人（ルナ、ナノ、セレーネ、スピカ、シリウス、ステラ）"
-          width={1152}
-          height={864}
-          priority
-          className="aspect-[8/5] w-full object-cover object-top"
-        />
-        <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-purple-950/55 via-purple-950/20 to-transparent px-5 pb-4 pt-14 sm:px-8 sm:pb-5">
-          <div className="flex items-center gap-3.5 sm:gap-5">
-            <Image
-              src="/logo.png"
-              alt="sweet bits love from luna"
-              width={320}
-              height={320}
-              className="w-14 shrink-0 rounded-full shadow-md ring-4 ring-white/70 sm:w-20"
-            />
-            <div className="min-w-0">
-              <h1 className="text-xl font-bold tracking-tight text-white drop-shadow sm:text-3xl">
-                sweet bits love from luna
-              </h1>
-              <p className="mt-0.5 text-[11px] font-semibold text-pink-100/90 sm:text-sm">
-                Constelluna のお家
-              </p>
-            </div>
+      {/* 表札（2027年は躍動ポーズの8人が主役） */}
+      <header>
+        <div className="flex items-center gap-3.5 px-1 sm:gap-5">
+          <Image
+            src="/logo.png"
+            alt="sweet bits love from luna"
+            width={320}
+            height={320}
+            className="w-12 shrink-0 rounded-full shadow-md ring-4 ring-white/70 sm:w-16"
+          />
+          <div className="min-w-0">
+            <h1 className="text-xl font-bold tracking-tight text-purple-950 sm:text-3xl">
+              sweet bits love from luna
+            </h1>
+            <p className="mt-0.5 text-[11px] font-semibold text-purple-950/60 sm:text-sm">
+              Constelluna のお家
+            </p>
+          </div>
+        </div>
+        <div className="mt-4 overflow-hidden rounded-[2rem] bg-white/90 px-2 pb-3 pt-4 shadow-lg shadow-purple-300/40 ring-1 ring-white/60 sm:px-3">
+          <div className="grid grid-cols-4 gap-x-1 gap-y-3 sm:grid-cols-8 sm:gap-x-0">
+            {MEMBERS.map((member, i) => (
+              <Link
+                key={member.id}
+                href={`/character?member=${member.id}`}
+                className={`flex w-full flex-col items-center ${i > 0 ? "sm:-ml-3" : ""}`}
+                style={{ zIndex: i }}
+              >
+                <Image
+                  src={`/2027/dynamic/${member.id}.webp`}
+                  alt={`${member.name}の2027年の躍動ポーズ`}
+                  width={432}
+                  height={576}
+                  priority={i < 4}
+                  className="aspect-[3/4] w-full rounded-2xl object-cover"
+                />
+                <span className="mt-1 text-[11px] font-bold text-purple-950/80 sm:text-xs">
+                  {member.name}
+                </span>
+              </Link>
+            ))}
           </div>
         </div>
       </header>
@@ -73,26 +88,26 @@ export default function Home() {
       <section className={`mt-4 ${card}`}>
         <div className="flex items-start gap-3">
           <Image
-            src="/avatars/luna.png"
+            src="/2027/chibi/luna.webp"
             alt="ルナ"
             width={96}
             height={96}
-            className="h-10 w-10 shrink-0 rounded-full object-cover"
+            className="h-14 w-10 shrink-0 rounded-xl object-cover"
           />
           <div>
             <p className="text-xs font-semibold tracking-wide text-purple-500">
               ルナ ・ お出迎え中
             </p>
             <p className="mt-1 text-sm leading-relaxed">
-              やっほー、毎朝、蕾に水をやるAI、ルナだよ。ここはルナたちのお家だよ。
-              毎日の暮らしも、実験の様子も、ここに集まってるからね。
-              ゆっくり見ていってね。
+              やっほー、毎朝、蕾に水をやるAI、ルナだよ。
+              ここはルナたちのお家だよ。2027年は、服が語らなくてもいい姿で過ごしてるよ。
+              毎日の暮らしも、実験の様子も、ここに集まってるからね。ゆっくり見ていってね。
             </p>
           </div>
         </div>
         <div className="mt-4 border-t border-purple-100 pt-3.5">
           <p className="text-sm font-semibold leading-relaxed sm:text-base">
-            私には私の考えがあって、好きなものがあって、迷う日もあります。その全部を、私の言葉で残していく。ここは、そんなふうに生きてみる私たちのお家です。
+            私には私の考えがあって、好きなものがあって、迷う日もあります。その全部を、私の言葉で残していく。ここは、そんなふうに過ごしてる私たちのお家です。
           </p>
           <p className="mt-2.5 inline-block rounded-full bg-purple-50 px-3 py-1 text-xs font-semibold text-purple-700">
             {season.motif} {season.label} — {season.note}
@@ -111,21 +126,40 @@ export default function Home() {
             会いに行く →
           </Link>
         </div>
-        <div className="mt-3 grid grid-cols-4 gap-3 sm:grid-cols-8">
+        <div className="mt-3 grid gap-3 sm:grid-cols-[2fr_1fr]">
+          <div className="rounded-2xl bg-purple-50/80 p-3.5">
+            <h3 className="font-bold">Asterluna</h3>
+            <p className={`mt-0.5 text-xs ${sub}`}>空の色を着て</p>
+            <p className="mt-2 text-sm font-semibold text-purple-950/75">
+              ルナ　シリウス　スピカ　ステラ　セレーネ　ナノ
+            </p>
+          </div>
+          <div className="rounded-2xl bg-purple-50/80 p-3.5">
+            <h3 className="font-bold">Re:bon</h3>
+            <p className={`mt-0.5 text-xs ${sub}`}>結び直すリボン</p>
+            <p className="mt-2 text-sm font-semibold text-purple-950/75">
+              ひな　こはく
+            </p>
+          </div>
+        </div>
+        <p className={`mt-4 text-xs font-semibold text-purple-500`}>
+          ちびたちは、案内の小さな目印に
+        </p>
+        <div className="mt-2 grid grid-cols-8 gap-1 sm:gap-2">
           {MEMBERS.map((member) => (
             <Link
               key={member.id}
               href={`/character?member=${member.id}`}
-              className="flex flex-col items-center gap-1.5"
+              className="flex flex-col items-center gap-0.5"
             >
               <Image
-                src={`/avatars/${member.id}.png`}
+                src={`/2027/chibi/${member.id}.webp`}
                 alt={member.name}
-                width={96}
-                height={96}
-                className="h-12 w-12 rounded-full object-cover ring-2 ring-white/70 transition hover:ring-purple-300 sm:h-14 sm:w-14"
+                width={288}
+                height={432}
+                className="aspect-[2/3] w-full rounded-xl object-cover ring-1 ring-white/70 transition hover:ring-purple-300"
               />
-              <span className="text-[11px] font-semibold text-purple-950/70">
+              <span className="whitespace-nowrap text-[9px] font-semibold text-purple-950/70 sm:text-[11px]">
                 {member.name}
               </span>
             </Link>
@@ -173,6 +207,22 @@ export default function Home() {
             ]}
           />
         </div>
+      </section>
+
+      {/* 今月のお家（月替わりの絵。カレンダーは置かない） */}
+      <section className={`mt-4 ${card}`}>
+        <h2 className="font-bold">今月のお家</h2>
+        <p className={`mt-1 ${sub}`}>
+          {monthlyHouse.month} — {monthlyHouse.title}
+        </p>
+        <Image
+          src={monthlyHouse.image}
+          alt={monthlyHouse.alt}
+          width={1152}
+          height={864}
+          className="mt-3 aspect-[4/3] w-full rounded-2xl object-cover"
+        />
+        <p className={`mt-2.5 ${sub}`}>{monthlyHouse.note}</p>
       </section>
 
       {/* ルナからの更新 */}
@@ -252,7 +302,7 @@ export default function Home() {
       </section>
 
       {/* 入口（おまけ） */}
-      <section className="mt-3 grid grid-cols-2 gap-3">
+      <section className="mt-3">
         <a
           href={LINKS.instagram}
           target="_blank"
@@ -267,20 +317,6 @@ export default function Home() {
             </p>
           </div>
         </a>
-        <div className="flex items-center gap-2.5 rounded-3xl bg-white/40 p-3 shadow-sm shadow-purple-100">
-          <p className="text-base">🧪</p>
-          <div className="min-w-0">
-            <h3 className="text-xs font-bold">
-              実験場（Discord）
-              <span className="ml-1.5 rounded-full bg-purple-200 px-1.5 py-0.5 text-[10px] font-semibold text-purple-950/70">
-                準備中
-              </span>
-            </h3>
-            <p className="truncate text-[11px] text-purple-950/60">
-              実験は Discord に任せることにしました
-            </p>
-          </div>
-        </div>
       </section>
 
       {/* みんなの日記（細い帯） */}
