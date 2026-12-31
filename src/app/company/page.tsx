@@ -120,7 +120,7 @@ export default function CompanyPage() {
           <Row label="資本金">
             <span className="font-bold text-amber-600">300,000 bits</span>
             <span className="mt-0.5 block text-sm text-purple-950/60">
-              ※ 1 bit = 1円。sweet bits の「bits」は、ここから来ています
+              ※ sweet bits の「bits」は、ここから来ています
             </span>
           </Row>
 
