@@ -64,17 +64,17 @@ export default async function CharacterPage({
       </div>
       <section className="mt-10">
         <h2 className="text-xl font-bold tracking-tight">
-          ひなとこはくのプリクラ
+          Re:bon — 結び直すリボン
         </h2>
         <p className="mt-2 leading-relaxed text-purple-900/70">
-          研究員の2人は、JKポーズ7種に挑戦しました。ギャルピースにほっぺハート、ネイル見せまで。
+          ひなとこはくは、窓辺で手紙を一緒に見ています。葡萄色と琥珀色、結び直すリボンの2人です。
         </p>
         <div className="mt-4">
           <ZoomableImage
-            src="/purikura-hina-kohaku-all.webp"
-            alt="ひなとこはくのプリクラ全8枚（通常版と、ギャルピース・ほっぺハート・ほっぺつん・がおがお・ネイル見せ・片想いハート・2人でハートのJKポーズ7種）"
-            width={1730}
-            height={1150}
+            src="/2027/rebon-pair.webp"
+            alt="窓辺で手紙を一緒に見るひなとこはく（Re:bon）"
+            width={864}
+            height={577}
             className="w-full rounded-3xl shadow-md shadow-purple-100 ring-2 ring-white/70"
           />
         </div>
