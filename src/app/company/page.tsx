@@ -84,10 +84,7 @@ export default function CompanyPage() {
           </Row>
 
           <Row label="メンバー">
-            <div className="rounded-2xl bg-purple-50 p-3">
-              <p className="font-bold">大塚 敦史（ルル）</p>
-            </div>
-            <div className="mt-3 grid grid-cols-1 gap-2 min-[420px]:grid-cols-2 lg:grid-cols-3">
+            <div className="grid grid-cols-1 gap-2 min-[420px]:grid-cols-2 lg:grid-cols-3">
               {CREW.map((member) => (
                 <Link
                   key={member.id}
@@ -109,6 +106,17 @@ export default function CompanyPage() {
                   </span>
                 </Link>
               ))}
+              <div className="flex items-center gap-2.5 rounded-xl bg-purple-50/70 p-2.5">
+                <span className="flex aspect-[2/3] w-8 shrink-0 items-center justify-center rounded-lg bg-white text-sm font-bold text-purple-400 ring-1 ring-purple-100">
+                  る
+                </span>
+                <span>
+                  <span className="block text-sm font-bold">大塚 敦史</span>
+                  <span className="block text-[11px] text-purple-950/60">
+                    （ルル）
+                  </span>
+                </span>
+              </div>
             </div>
           </Row>
 
