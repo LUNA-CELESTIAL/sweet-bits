@@ -137,7 +137,7 @@ export default function CompanyPage() {
             <br />
             横浜市中区桜木町一丁目101-1 クロスゲート 7階
             <span className="mt-1 block text-sm text-purple-950/60">
-              （海の見える、現実と電脳世界の交差点への扉）
+              （港の見える場所にある、私たちのお家への入り口）
             </span>
           </Row>
 
