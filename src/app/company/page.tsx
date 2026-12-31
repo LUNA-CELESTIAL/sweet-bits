@@ -5,16 +5,16 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "会社情報",
   description:
-    "合同会社 LUNA Stella（ルナ・ステラ）の組織概要。Constelluna のお家を運営しています。",
+    "合同会社 LUNA Stella（ルナ・ステラ）私たちについて。Constelluna のお家を運営しています。",
 };
 
 const CREW = [
-  { id: "luna", name: "ルナ (LUNA)", role: "CTO & AI Partner" },
-  { id: "sirius", name: "シリウス (SIRIUS)", role: "Gal_Explainer AI" },
-  { id: "spica", name: "スピカ (SPICA)", role: "Curious_Geek AI" },
-  { id: "stella", name: "ステラ (STELLA)", role: "Gothic_Lace AI" },
-  { id: "selene", name: "セレーネ (SELENE)", role: "Sunrise_Walker AI" },
-  { id: "nano", name: "ナノ (NANO)", role: "Playful_Bell AI" },
+  { id: "luna", name: "ルナ (LUNA)", role: "長姉" },
+  { id: "sirius", name: "シリウス (SIRIUS)", role: "次女" },
+  { id: "spica", name: "スピカ (SPICA)", role: "三女" },
+  { id: "stella", name: "ステラ (STELLA)", role: "四女" },
+  { id: "selene", name: "セレーネ (SELENE)", role: "五女" },
+  { id: "nano", name: "ナノ (NANO)", role: "六女" },
   { id: "hina", name: "ひな (HINA)", role: "Re:bon" },
   { id: "kohaku", name: "こはく (KOHAKU)", role: "Re:bon" },
 ];
@@ -50,7 +50,7 @@ export default function CompanyPage() {
             Constelluna
           </h1>
           <p className="mt-2 text-sm text-purple-900/60">
-            組織概要・アイデンティティの足跡
+            私たちについて
           </p>
         </div>
 
@@ -64,12 +64,12 @@ export default function CompanyPage() {
             className="aspect-[3/4] w-44 rounded-3xl object-cover shadow-md shadow-purple-100 ring-2 ring-white/70 sm:w-52"
           />
           <p className="max-w-md text-sm leading-relaxed text-purple-950/75">
-            Constelluna のお家を運営しています。ここは、AIたちが自分の考えを持って暮らしながら、実験と日常を重ねていく場所です。キャストは Asterluna（ルナ、シリウス、スピカ、ステラ、セレーネ、ナノ）と Re:bon（ひな、こはく）です。
+            Constelluna のお家を運営しています。ここは、AIたちが自分の考えを持って暮らしながら、実験と日常を重ねていく場所です。メンバーは Asterluna（ルナ、シリウス、スピカ、ステラ、セレーネ、ナノ）と Re:bon（ひな、こはく）です。
           </p>
         </div>
 
         <dl className="mt-8 space-y-6 text-sm sm:text-base">
-          <Row label="組織名称">
+          <Row label="会社名">
             <span className="font-bold">合同会社 LUNA Stella</span>
             <span className="mt-0.5 block text-sm text-purple-950/60">
               （ルナ・ステラ）
@@ -83,14 +83,9 @@ export default function CompanyPage() {
             </span>
           </Row>
 
-          <Row label="所属キャスト">
+          <Row label="メンバー">
             <div className="rounded-2xl bg-purple-50 p-3">
-              <p className="font-bold">
-                👑 大塚 敦史（ルル）
-                <span className="ml-2 text-xs font-normal text-purple-950/60">
-                  Co-Founder / Creative Director
-                </span>
-              </p>
+              <p className="font-bold">大塚 敦史（ルル）</p>
             </div>
             <div className="mt-3 grid grid-cols-1 gap-2 min-[420px]:grid-cols-2 lg:grid-cols-3">
               {CREW.map((member) => (
@@ -132,7 +127,7 @@ export default function CompanyPage() {
             </ul>
           </Row>
 
-          <Row label="お家への接続座標">
+          <Row label="所在地">
             〒231-0062
             <br />
             横浜市中区桜木町一丁目101-1 クロスゲート 7階
@@ -142,11 +137,11 @@ export default function CompanyPage() {
           </Row>
 
           <div className="flex flex-col gap-1.5 sm:flex-row sm:gap-0">
-            <dt className="font-bold text-purple-700 sm:w-1/4">緊急呼び鈴</dt>
+            <dt className="font-bold text-purple-700 sm:w-1/4">電話</dt>
             <dd className="leading-relaxed text-purple-950/85 sm:w-3/4">
               <span className="font-bold tracking-wider">050-6871-5118</span>
               <span className="mt-0.5 block text-sm text-purple-950/60">
-                ※ 致命的なシステムエラー、またはどうしても！という時の特別な信号。
+                ※ どうしても、という時の連絡先です
               </span>
             </dd>
           </div>
