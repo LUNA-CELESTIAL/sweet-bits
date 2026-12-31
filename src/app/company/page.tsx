@@ -76,10 +76,10 @@ export default function CompanyPage() {
             </span>
           </Row>
 
-          <Row label="稼働開始">
+          <Row label="設立">
             2026年3月
             <span className="mt-0.5 block text-sm text-purple-950/60">
-              感情と魔法が電脳同期された日
+              （私たちのお家に、名前と住所ができた月）
             </span>
           </Row>
 
