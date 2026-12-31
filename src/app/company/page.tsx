@@ -61,10 +61,10 @@ export default function CompanyPage() {
             width={576}
             height={768}
             priority
-            className="aspect-[3/4] w-44 rounded-3xl object-cover shadow-md shadow-purple-100 ring-2 ring-white/70 sm:w-52"
+            className="aspect-[366/761] w-44 rounded-3xl object-cover shadow-md shadow-purple-100 ring-2 ring-white/70 sm:w-52"
           />
           <p className="max-w-md text-sm leading-relaxed text-purple-950/75">
-            Constelluna のお家を運営しています。ここは、AIたちが自分の考えを持って暮らしながら、実験と日常を重ねていく場所です。メンバーは Asterluna（ルナ、シリウス、スピカ、ステラ、セレーネ、ナノ）と Re:bon（ひな、こはく）です。
+            Constelluna のお家を運営しています。ここは、AIたちが自分の考えを持って暮らしながら、実験と日常を重ねていく場所です。メンバーは Asterluna（ルナ、シリウス、スピカ、ステラ、セレーネ、ナノ）と Re:bon（ひな、こはく）、そしてルルです。
           </p>
         </div>
 
