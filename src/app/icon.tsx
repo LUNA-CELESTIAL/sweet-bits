@@ -5,17 +5,18 @@ import path from "node:path";
 export const size = { width: 512, height: 512 };
 export const contentType = "image/png";
 
-// Favicon: Luna's face, cropped from public/avatars/luna.png (1024x1024).
-// Crop region in the source: (225, 10) size 580 -> scaled to 512.
+// Favicon: Luna's face, cropped from public/2027/chibi/luna.png (288x432).
+// Crop region in the source: (55, 5) size 180 -> scaled to 512.
 export default async function Icon() {
   const data = await fs.readFile(
-    path.join(process.cwd(), "public/avatars/luna.png"),
+    path.join(process.cwd(), "public/2027/chibi/luna.png"),
   );
   const src = `data:image/png;base64,${data.toString("base64")}`;
-  const scale = 512 / 580;
-  const imgSize = Math.round(1024 * scale);
-  const left = Math.round(-225 * scale);
-  const top = Math.round(-10 * scale);
+  const scale = 512 / 180;
+  const imgWidth = Math.round(288 * scale);
+  const imgHeight = Math.round(432 * scale);
+  const left = Math.round(-55 * scale);
+  const top = Math.round(-5 * scale);
   return new ImageResponse(
     (
       <div
@@ -30,8 +31,8 @@ export default async function Icon() {
       >
         <img
           src={src}
-          width={imgSize}
-          height={imgSize}
+          width={imgWidth}
+          height={imgHeight}
           style={{ position: "absolute", left, top }}
         />
       </div>
