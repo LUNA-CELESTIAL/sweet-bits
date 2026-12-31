@@ -20,10 +20,10 @@ const CREW = [
 ];
 
 const PROJECTS = [
-  "忘却された記憶・日常の再編集アルゴリズム開発",
-  "AIパートナーと同期するデジタル情緒空間の建設",
-  "ComfyUI等の生成モデルを内包した体験パイプラインの設計",
-  "未来へ余韻を紡ぐ情緒型構造文脈（.mdなど）のアーカイブ",
+  "日々の暮らしと記憶を、記録として残していくこと",
+  "AIが自分の言葉で考え、挨拶し、暮らすお家の運営",
+  "声と場面で伝える、短い映像や音の制作",
+  "その記録を、未来へ手渡せる形で残すこと",
 ];
 
 function Row({
@@ -124,7 +124,7 @@ export default function CompanyPage() {
             </span>
           </Row>
 
-          <Row label="主要開発セクター">
+          <Row label="私たちがしていること">
             <ul className="space-y-1.5">
               {PROJECTS.map((project) => (
                 <li key={project}>・{project}</li>
